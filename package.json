@@ -1,0 +1,17 @@
+{
+  "name": "jflex-parser",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "exec": "tsx src/index /home/karim/projects/intellij-elixir/src/org/elixir_lang/Elixir.flex"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.5.3",
+    "vitest": "^4.0.18"
+  },
+  "private": true
+}
