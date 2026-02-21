@@ -3,7 +3,7 @@
 Created mainly to help visualize [intellij-elixir](https://github.com/KronicDeth/intellij-elixir)'s [.flex 
 lexer file](https://github.com/KronicDeth/intellij-elixir/blob/main/src/org/elixir_lang/Elixir.flex). 
 The regexes I used are most definitely overfit to this specific file's style, but I tried my best
-to make them general enough.
+to make them general enough. They still don't work well though, and miss a lot of transitions.
 
 ## Behavior
 
