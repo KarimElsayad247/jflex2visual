@@ -11,6 +11,8 @@ import {
 import { State } from "./models/state";
 import { Transition } from "./models/transition";
 import { Action } from "./models/action";
+import { write_mermaid } from "./mermaid_writer";
+import { write_plantuml } from "./write_plantuml";
 
 const file_path = process.argv[2];
 const file_content = fs.readFileSync(file_path, "utf-8");
@@ -62,5 +64,16 @@ rules.forEach(rule => {
   });
 });
 
+const plantuml = write_plantuml({
+  states: Object.values(states),
+  transitions: transitions
+})
 
-console.log(transitions);
+console.log(plantuml);
+
+// const mermaid = write_mermaid({
+//   states: Object.values(states),
+//   transitions: transitions
+// })
+//
+// console.log(mermaid);
